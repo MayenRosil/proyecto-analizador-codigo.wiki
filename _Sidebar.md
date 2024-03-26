@@ -7,4 +7,7 @@
     * [ASIGNACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/OPERADORES-DE-ASIGNACION) 
     * [ARITMETICOS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/OPERADORES-ARITMETICOS) 
     * [IGUALDAD](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/OPERADORES-DE-IGUALDAD) 
-    * [RELACIONALES](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/OPERADORES-RELACIONALES) 
+    * [RELACIONALES](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/OPERADORES-RELACIONALES)
+* [SENTENCIAS DE CONTROL](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)
+* [CICLOS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)
+* [MODIFICADORES DE ACCESO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)
