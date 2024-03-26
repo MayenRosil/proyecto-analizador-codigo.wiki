@@ -3,4 +3,5 @@ Para el uso de los modificadores de acceso en el lenguaje de programación "ATOM
 ```
 PUBLIC    = PLANTILLA
 PRIVATE   = BANCA
-PROTECTED = NO_CONVOCADO
+DEFAULT   = NO_CONVOCADO
+PROTECTED = LESIONADO
