@@ -1,3 +1,0 @@
-Para la declaración de Variables, con su tipo de dato se sigue la siguiente estructura:
-
-<POSICION_JUGADOR> + <NOMBRE_DE_VARIABLE>
