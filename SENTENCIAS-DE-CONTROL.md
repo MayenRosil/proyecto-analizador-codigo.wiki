@@ -54,5 +54,34 @@ PASE_FILTRADO(Expresion){
         //Codigo a ejecutar si ninguno de los casos anteriores coincide con sus expresiones.
 }
 ```
+Ejemplo:
+```
+DEFENSA diadelasemana = 3;
+TECNICO nombredeldia;
 
-
+PASE_FILTRADO(diadelasemana){
+    OPCION 1:
+        nombredeldia = "Lunes";
+    FALTA;
+    OPCION 2:
+        nombredeldia = "Martes";
+    FALTA;
+    OPCION 3:
+        nombredeldia = "Miercoles";
+    FALTA;
+    OPCION 4:
+        nombredeldia = "Jueves";
+    FALTA;
+    OPCION 5:
+        nombredeldia = "Viernes";
+    FALTA;
+    OPCION 6:
+        nombredeldia = "Sabado";
+    FALTA;
+    OPCION 7:
+        nombredeldia = "Domingo";
+    FALTA;    
+    DEFAULT:
+        SYSTEM.OUT.DISPARO("No es dia de la semana");
+}
+```
