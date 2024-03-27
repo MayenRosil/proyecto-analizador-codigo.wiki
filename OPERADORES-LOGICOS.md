@@ -4,6 +4,7 @@ Para el uso de operadores logicos en el lenguaje de programación "ATOM" son los
 AND = Doblete
 OR = Solo
 NOT = Gol Anulado
+XOR = Mano a Mano 
 ```
 COMO UTILIZAR "AND"
 ```
@@ -43,3 +44,15 @@ PASE (Gol Anulado isInjured) {
     console.log("This player is injured and cannot play.");
 }
 
+```
+COMO UTILIZAR "XOR"
+```
+// Definir dos valores booleanos
+let a = true;
+let b = false;
+
+// Calcular el XOR entre a y b
+let resultadoXOR = a Mano a Mano b;
+
+// Imprimir el resultado
+console.log(resultadoXOR); // Imprimirá true
