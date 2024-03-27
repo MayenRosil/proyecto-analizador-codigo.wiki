@@ -30,4 +30,16 @@ PASE (position === "delantero" Alternativa nationality === "Brasil") {
     console.log("This player does not meet the specified criteria.");
 }
 
+```
+COMO UTILIZAR "NOT"
+```
+// Define variables
+let isInjured = true;
+
+// Check if a player is not injured
+PASE (Recuperar isInjured) {
+    console.log("This player is fit to play.");
+} RECHAZO {
+    console.log("This player is injured and cannot play.");
+}
 
