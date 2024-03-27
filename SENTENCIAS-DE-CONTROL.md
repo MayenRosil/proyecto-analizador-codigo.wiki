@@ -4,3 +4,55 @@ Para el uso de sentencias de control en el lenguaje de programación "ATOM" al s
 IF     = PASE
 ELSE   = RECHAZO
 SWITCH = PASE_FILTRADO
+CASE   = OPCION
+BREAK  = FALTA
+```
+
+**Como usar PASE**
+```
+PASE(Condicion){
+    //Codigo a ejecutar si la condicion es verdadera.
+}
+```
+Ejemplo:
+```
+DEFENSA x = 10;
+PASE (x > 5){
+    SYSTEM.OUT.DISPARO("x es mayor que 5");
+}
+```
+
+**Como usar RECHAZO**
+```
+PASE(Condicion){
+    //Codigo a ejecutar si la condicion es verdadera.
+} RECHAZO {
+    //Codigo a ejecutar si la condicion es falsa.
+}
+```
+Ejemplo:
+```
+DEFENSA edad = 20;
+PASE(edad >= 18){
+    SYSTEM.OUT.DISPARO("Eres mayor de edad");
+} RECHAZO {
+    SYSTEM.OUT.DISPARO("Eres menor de edad");
+}
+```
+
+**Como usar PASE_FILTRADO**
+```
+PASE_FILTRADO(Expresion){
+    OPCION valor1:
+        //Codigo a ejecutar si expresion == valor1
+    FALTA;
+    OPCION valor2:
+        //Codigo a ejecutar si expresion == valor2
+    FALTA;
+    //Mas casos si son necesarios.
+    DEFAULT:
+        //Codigo a ejecutar si ninguno de los casos anteriores coincide con sus expresiones.
+}
+```
+
+
