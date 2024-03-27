@@ -2,8 +2,8 @@ Para el uso de operadores logicos en el lenguaje de programación "ATOM" son los
 
 ```
 AND = Doblete
-OR = Alternativa
-NOT = Recuperar
+OR = Solo
+NOT = Gol Anulado
 ```
 COMO UTILIZAR "AND"
 ```
@@ -24,7 +24,7 @@ let position = "delantero";
 let nationality = "Brasil";
 
 
-PASE (position === "delantero" Alternativa nationality === "Brasil") {
+PASE (position === "delantero" Solo nationality === "Brasil") {
     console.log("This player is either a forward or from Brazil.");
 } RECHAZO{
     console.log("This player does not meet the specified criteria.");
@@ -37,7 +37,7 @@ COMO UTILIZAR "NOT"
 let isInjured = true;
 
 // Check if a player is not injured
-PASE (Recuperar isInjured) {
+PASE (Gol Anulado isInjured) {
     console.log("This player is fit to play.");
 } RECHAZO {
     console.log("This player is injured and cannot play.");
