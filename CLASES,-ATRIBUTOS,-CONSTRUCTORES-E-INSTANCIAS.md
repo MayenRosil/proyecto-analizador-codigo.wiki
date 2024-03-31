@@ -63,3 +63,14 @@ PLANTILLA PARTIDO persona{
     }
 }
 ```
+
+### INSTANCIAS
+Una instancia de una clase es un objeto creado a partir de esa clase. Para crear una instancia en ATOM, utilizamos el operador "CONTRATACION", seguido del nombre del constructor de la clase, a continuación su estructura.
+
+```javascript
+NombreDeLaClase nombreDeLaInstancia = CONTRATACION NombreDeLaClase(argumentosDelConstructor);
+```
+**EJEMPLO:**
+```javascript
+Persona persona1 = CONTRATACION Persona("Juan", 25, 1.75);
+```
