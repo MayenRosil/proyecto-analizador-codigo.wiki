@@ -55,7 +55,9 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 
 
 
+-----------------------------------------------------
 
+# PENDIENTE REASIGNAR A SU SEGMENTO DE UTILIZACION.
 
 | JAVA              | ATOM              |
 | ----------------- | ----------------- |
