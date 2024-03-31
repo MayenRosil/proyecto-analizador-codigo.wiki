@@ -11,3 +11,4 @@
 * [SENTENCIAS DE CONTROL](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)
 * [CICLOS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)
 * [MODIFICADORES DE ACCESO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)
+* [CLASES, ATRIBUROS, CONSTRUCTORES E INTANCIAS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS)
