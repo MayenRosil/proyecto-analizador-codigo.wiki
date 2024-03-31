@@ -28,7 +28,7 @@ PLANTILLA PARTIDO Ejemplo {
 ```
 
 ### ALCANCE DE BLOQUE (Block scope):
-Las variables declaradas dentro de bloques de codigo (como bucles "DRIBLE" y "REGATEO", o bloques "PASE") solo son accesibles dentro de ese bloque.
+Las variables declaradas dentro de bloques de código (como bucles "DRIBLE" y "REGATEO", o bloques "PASE") solo son accesibles dentro de ese bloque.
 
 **EJEMPLO:**
 ```javascript
@@ -38,6 +38,17 @@ PLANTILLA PARTIDO Ejemplo {
             DEFENSA variableBloque; // Esta es una variable de bloque
             // La variableBloque solo es accesible dentro de este bloque
         }
+    }
+}
+```
+### ALCANCE DE PARAMETROS (Parameter scope):
+Las variables que actúan como parámetros de un método solo son accesibles dentro de ese método.
+
+**EJEMPLO:**
+```javascript
+PLANTILLA PARTIDO Ejemplo {
+    PLANTILLA FORMACION método(DEFENSA parámetro) {
+        // El parámetro solo es accesible dentro de este método
     }
 }
 ```
