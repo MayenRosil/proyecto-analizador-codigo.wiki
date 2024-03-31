@@ -21,7 +21,7 @@ pase (age < 25 Doblete hasExperience) {
 }
 ```
 COMO UTILIZAR "OR" 
-```
+```javascript
 // Define variables
 let position = "delantero";
 let nationality = "Brasil";
@@ -35,7 +35,7 @@ PASE (position === "delantero" Solo nationality === "Brasil") {
 
 ```
 COMO UTILIZAR "NOT"
-```
+```javascript
 // Define variables
 let isInjured = true;
 
@@ -48,7 +48,7 @@ PASE (Gol Anulado isInjured) {
 
 ```
 COMO UTILIZAR "XOR"
-```
+```javascript
 // Definir dos valores booleanos
 let a = true;
 let b = false;
