@@ -25,6 +25,7 @@ PLANTILLA PARTIDO Ejemplo {
         // La variableMetodo solo es accesible dentro de este método
     }
 }
+```
 
 ### ALCANCE DE BLOQUE (Block scope):
 Las variables declaradas dentro de bloques de codigo (como bucles "DRIBLE" y "REGATEO", o bloques "PASE") solo son accesibles dentro de ese bloque.
