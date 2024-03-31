@@ -40,7 +40,7 @@ COMO UTILIZAR "NOT"
 let isInjured = true;
 
 // Check if a player is not injured
-PASE (Gol Anulado isInjured) {
+PASE (Gol_Anulado isInjured) {
     console.log("This player is fit to play.");
 } RECHAZO {
     console.log("This player is injured and cannot play.");
@@ -54,7 +54,7 @@ let a = true;
 let b = false;
 
 // Calcular el XOR entre a y b
-let resultadoXOR = a Mano a Mano b;
+let resultadoXOR = a Mano_A_Mano b;
 
 // Imprimir el resultado
 console.log(resultadoXOR); // Imprimirá true
