@@ -32,7 +32,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 | INTERFACE     |                 | 
 |LONG|[PORTERO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 | NATIVE        |                 | 
-| NEW           |                 | 
+|NEW|[CONTRATACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#instancias)| 
 | PACKAGE       |                 | 
 |PRIVATE|[BANCA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |PROTECTED|[LESIONADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
