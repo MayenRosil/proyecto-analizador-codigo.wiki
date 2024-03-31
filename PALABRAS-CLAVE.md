@@ -10,7 +10,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 |CASE|[OPCION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
 | CATCH         |                 | 
 |CHAR|[TECNICO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
-| CLASS         |                 | 
+|CLASS|[PARTIDO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#clases)| 
 | CONST         | (no utilizado)  | 
 | CONTINUE      |                 | 
 |DEFAULT|[NO_CONVOCADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
@@ -44,7 +44,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 | SUPER         |                 | 
 |SWITCH|[PASE_FILTRADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
 | SYNCHRONIZED  |                 | 
-| THIS          |                 | 
+|THIS|[PELOTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#constructores)| 
 | THROW         |                 | 
 | THROWS        |                 | 
 | TRANSIENT     |                 | 
