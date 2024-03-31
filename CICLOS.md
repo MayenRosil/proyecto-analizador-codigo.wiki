@@ -4,7 +4,7 @@ Para el uso de ciclos en el lenguaje de programación "ATOM" al ser inspirado en
 | - | - |
 |FOR|DRIBLE|
 |WHILE|REGATEO|
-|DO WHILE|TIRO RASO|
+|DO WHILE|TIRO REGATEO|
 
 **Como usar DRIBLE**
 ```javascript
@@ -38,7 +38,7 @@ REGATEO(i <= 10){
 ```javascript
 TIRO{
     //Cuerpo del bucle.
-} RASO (Condición);
+} REGATEO (Condición);
 ```
 Ejemplo:
 ```javascript
@@ -46,5 +46,5 @@ DEFENSA i = 1;
 TIRO{
     SYSTEM.OUT.DISPARO(i);
     i++;
-} RASO(i <= 10);
+} REGATEO(i <= 10);
 ```
