@@ -7,26 +7,26 @@ Para el uso de ciclos en el lenguaje de programación "ATOM" al ser inspirado en
 |DO WHILE|TIRO RASO|
 
 **Como usar DRIBLE**
-```
+```javascript
 DRIBLE(Inicialización; Condición; Expresion_de_actualizacion){
     // cuerpo del bucle.
 }
 ```
 Ejemplo:
-```
+```javascript
 DRIBLE(DEFENSA i = 1; i <= 10; i++){
     SYSTEM.OUT.DISPARO(i)
 }
 ```
 
 **Como usar REGATEO**
-```
+```javascript
 REGATEO(Condicion){
     // cuerpo del bucle.
 }
 ```
 Ejemplo:
-```
+```javascript
 DEFENSA i = 1;
 REGATEO(i <= 10){
     SYSTEM.OUT.DISPARO(i);
@@ -35,13 +35,13 @@ REGATEO(i <= 10){
 ```
 
 **Como usar TIRO RASO**
-```
+```javascript
 TIRO{
     //Cuerpo del bucle.
 } RASO (Condición);
 ```
 Ejemplo:
-```
+```javascript
 DEFENSA i = 1;
 TIRO{
     SYSTEM.OUT.DISPARO(i);
