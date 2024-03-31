@@ -67,7 +67,8 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 |DEFAULT|OFFSIDE|
 
 **Como usar TECNICO**
-```
+```javascript
+
 DEFENSA x = 10;
 PASE (x > 5){
     DEFENSA Z = 5+X;
@@ -75,7 +76,7 @@ PASE (x > 5){
 }
 ```
 **Como usar VASCULACION**
-```
+```javascript
 DRIBLE (DEFENZA K = 0;K<10){
 PASE (K==5){
 VASCULACION;
@@ -84,11 +85,11 @@ SYSTEM.OUT.PRINTLN(K);
 }
 ```
 **Como usar FISICO**
-```
+```javascript
 FISICO "NOMBRE DEL PAQUETE";
 ```
 **Como usar OFFSIDE**
-```
+```javascript
 Pendiente
 OFFSIDE PLANTILLA 
 
