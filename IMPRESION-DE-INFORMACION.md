@@ -1,0 +1,1 @@
+Espacio para impresion de informacion a consola o ventana emergente.
