@@ -33,3 +33,33 @@ PLANTILLA PARTIDO persona{
     VOLANTE altura;
 }
 ```
+
+### CONSTRUCTORES
+Un constructor es un metodo especial que se llama automaticamente cuando se crea una instancia en su clase. Se utiliza para inicializar los objetos de la clase. En java un constructor tiene el mismo nombre que la clase y no tiene un tipo de retorno explicito, su estructura es:
+
+```javascript
+PLANTILLA PARTIDO nombre_clase {
+    //Atributos
+    TECNICO atributo1;
+    DEFENSA atributo2;
+    
+    //Constructor
+    PLANTILLA nombre_clase(TECNICO atributo1, DEFENSA atributo2){
+        PELOTA.atributo1 = atributo1;
+        PELOTA.atributo2 = atributo2;
+    }
+}
+``` 
+**EJEMPLO:**
+```javacript
+PLANTILLA PARTIDO persona{
+    TECNICO nombre;
+    DEFENSA edad;
+    VOLANTE altura;
+    PLANTILLA persona(TECNICO nombre, DEFENSA edad, VOLANTE altura){
+        PELOTA.nombre = nombre;
+        PELOTA.edad = edad;
+        PELOTA.altura = altura;
+    }
+}
+```
