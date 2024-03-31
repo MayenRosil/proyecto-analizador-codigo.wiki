@@ -1,11 +1,12 @@
 Para el uso de operadores logicos en el lenguaje de programación "ATOM" son los siguientes:
 
-```
-AND = Doblete
-OR = Solo
-NOT = Gol Anulado
-XOR = Mano a Mano 
-```
+|NOMBRE|ATOM|
+| ----------- | ------------ |
+|AND|DOBLETE|
+|OR|SOLO|
+|NOT|GOL_ANULADO|
+|XOR|MANO_A_MANO|
+
 COMO UTILIZAR "AND"
 ```
 // Define variables
