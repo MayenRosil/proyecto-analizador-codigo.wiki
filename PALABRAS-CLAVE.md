@@ -1,4 +1,61 @@
-En este apartado se encuentran las palabras reservadas dentro del lenguaje de programación ATOM y son los siguientes:
+En ATOM, las palabras clave son los términos reservados que tienen significados específicos y no pueden ser utilizados como nombres de variables, métodos o clases. Aquí encontraran una lista de las palabras clave inspiradas en el lenguaje de programación JAVA del cual este toma su estructura siendo las siguientes:
+
+| PALABRA CLAVE | ATOM            | 
+|---------------|-----------------| 
+| ABSTRACT      |                 | 
+| ASSERT        |                 | 
+|BOOLEAN|[ARBITRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+|BREAK|[FALTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
+|BYTE|[DELANTERO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)|
+|CASE|[OPCION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
+| CATCH         |                 | 
+|CHAR|[TECNICO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+| CLASS         |                 | 
+| CONST         | (no utilizado)  | 
+| CONTINUE      |                 | 
+|DEFAULT|[NO_CONVOCADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
+|DO|[TIRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
+|DOUBLE|[VOLANTE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+|ELSE|[RECHAZO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
+| ENUM          |                 | 
+| EXTENDS       |                 | 
+| FINAL         |                 | 
+| FINALLY       |                 | 
+|FLOAT|[EXTREMO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+|FOR|[DRIBLE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
+| GOTO          | (no utilizado)  | 
+|IF|[PASE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
+| IMPLEMENTS    |                 | 
+| IMPORT        |                 | 
+| INSTANCEOF    |                 | 
+|INT|[DEFENSA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+| INTERFACE     |                 | 
+|LONG|[PORTERO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+| NATIVE        |                 | 
+| NEW           |                 | 
+| PACKAGE       |                 | 
+|PRIVATE|[BANCA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
+|PROTECTED|[LESIONADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
+|PUBLIC|[PLANTILLA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)|
+| RETURN        |                 | 
+|SHORT|[CENTROCAMPISTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
+| STATIC        |                 | 
+| STRICTFP      |                 | 
+| SUPER         |                 | 
+|SWITCH|[PASE_FILTRADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
+| SYNCHRONIZED  |                 | 
+| THIS          |                 | 
+| THROW         |                 | 
+| THROWS        |                 | 
+| TRANSIENT     |                 | 
+| TRY           |                 | 
+| VOID          |                 | 
+| VOLATILE      |                 | 
+|WHILE|[REGATEO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)|
+
+
+
+
 
 | JAVA              | ATOM              |
 | ----------------- | ----------------- |
