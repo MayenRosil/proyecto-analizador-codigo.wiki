@@ -8,8 +8,8 @@ Para el uso de operadores logicos en el lenguaje de programación "ATOM" son los
 |XOR|MANO_A_MANO|
 
 COMO UTILIZAR "AND"
-```
-Javascript
+
+```javascript
 // Define variables
 let age = 20;
 let hasExperience = true;
