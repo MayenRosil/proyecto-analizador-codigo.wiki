@@ -14,3 +14,5 @@
 * [CLASES, ATRIBUROS, CONSTRUCTORES E INTANCIAS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS)
 * [METODOS Y PARAMETROS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/METODOS-Y-PARAMETROS)
 * [IMPRESION DE INFORMACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/IMPRESION-DE-INFORMACION)
+* [ENUMERACIONES]
+* [BLOQUES DE CODIGO]
