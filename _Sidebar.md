@@ -12,3 +12,4 @@
 * [CICLOS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)
 * [MODIFICADORES DE ACCESO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)
 * [CLASES, ATRIBUROS, CONSTRUCTORES E INTANCIAS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS)
+* [METODOS Y PARAMETROS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/METODOS-Y-PARAMETROS)
