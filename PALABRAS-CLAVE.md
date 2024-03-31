@@ -1,10 +1,12 @@
-ESPACIO PARA DESIGNAR LAS PALABRAS CLAVES
-```
-RETURN     = TECNICO
-CONTINUE   = VASCULACION
-PACKAGE    = FISICO
-DEFAULT    = OFFSIDE
-```
+En este apartado se encuentran las palabras reservadas dentro del lenguaje de programación ATOM y son los siguientes:
+
+| JAVA              | ATOM              |
+| ----------------- | ----------------- |
+|RETURN|TECNICO|
+|CONTINUE|VASCULACION|
+|PACKAGE|FISICO|
+|DEFAULT|OFFSIDE|
+
 **Como usar TECNICO**
 ```
 DEFENSA x = 10;
