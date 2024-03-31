@@ -51,7 +51,7 @@ PLANTILLA PARTIDO nombre_clase {
 }
 ``` 
 **EJEMPLO:**
-```javacript
+```javascript
 PLANTILLA PARTIDO persona{
     TECNICO nombre;
     DEFENSA edad;
