@@ -15,4 +15,4 @@
 * [METODOS Y PARAMETROS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/METODOS-Y-PARAMETROS)
 * [IMPRESION DE INFORMACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/IMPRESION-DE-INFORMACION)
 * [ENUMERACIONES](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ENUMERACIONES)
-* [BLOQUES DE CODIGO]
+* [BLOQUES DE CODIGO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/BLOQUES-DE-CODIGO)
