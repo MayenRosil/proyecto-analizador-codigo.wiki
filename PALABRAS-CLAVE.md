@@ -49,7 +49,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 | THROWS        |                 | 
 | TRANSIENT     |                 | 
 | TRY           |                 | 
-| VOID          |                 | 
+|VOID|[FORMACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ALCANSE-DE-VARIABLES/_edit)| 
 | VOLATILE      |                 | 
 |WHILE|[REGATEO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)|
 
