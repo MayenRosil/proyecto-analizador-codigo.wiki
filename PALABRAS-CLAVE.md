@@ -26,7 +26,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 | GOTO          | (no utilizado)  | 
 |IF|[PASE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
 | IMPLEMENTS    |                 | 
-| IMPORT        |                 | 
+|IMPORT|[ALCANSA_BOLA]| 
 | INSTANCEOF    |                 | 
 |INT|[DEFENSA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 | INTERFACE     |                 | 
@@ -37,7 +37,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 |PRIVATE|[BANCA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |PROTECTED|[LESIONADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |PUBLIC|[PLANTILLA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)|
-| RETURN        |                 | 
+|RETURN|[CONTRA_ATAQUE]| 
 |SHORT|[CENTROCAMPISTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 | STATIC        |                 | 
 | STRICTFP      |                 | 
