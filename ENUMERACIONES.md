@@ -16,6 +16,7 @@ PARTIDO CAMISOLA diaSemana {
 Para usar esta "CAMISOLA" se puede declarar variables de tipo "diaSemana" y asignarles uno de los valores enumerados.
 
 **EJEMPLO:**
+```javascript
 PLANTILLA PARTIDO EjemploCamisola {
     PLANTILLA FORMACION JUGADOR main(String[] args) {
         diaSemana dia = diaSemana.Lunes;
