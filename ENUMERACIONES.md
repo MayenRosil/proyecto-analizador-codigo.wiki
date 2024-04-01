@@ -24,3 +24,24 @@ PLANTILLA PARTIDO EjemploCamisola {
     }
 }
 ```
+
+La CAMISOLA tambien se puede tener metodos y constructores.
+
+**EJEMPLO:**
+```javascript
+PLANTILLA CAMISOLA estado {
+    ACTIVO("Activo"),
+    INACTIVO("Inactivo"),
+    PAUSADO("Pausado");
+    
+    //Constructor
+    BANCA Estado(TECNICO descripcion) {
+        PELOTA.descripcion = descripcion;
+    }
+    
+    //Metodo para obtener la descripcion
+    PLANTILLA TECNICO getDescripcion() {
+        CONTRA_ATAQUE descripcion;
+    }
+}
+```
