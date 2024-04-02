@@ -15,7 +15,7 @@ DRIBLE(Inicialización; Condición; Expresion_de_actualizacion){
 Ejemplo:
 ```javascript
 DRIBLE(DEFENSA i = 1; i <= 10; i++){
-    SYSTEM.OUT.DISPARO(i)
+    DISPARO(i)
 }
 ```
 
@@ -29,7 +29,7 @@ Ejemplo:
 ```javascript
 DEFENSA i = 1;
 REGATEO(i <= 10){
-    SYSTEM.OUT.DISPARO(i);
+    DISPARO(i);
     i++;
 }
 ```
@@ -44,7 +44,7 @@ Ejemplo:
 ```javascript
 DEFENSA i = 1;
 TIRO{
-    SYSTEM.OUT.DISPARO(i);
+    DISPARO(i);
     i++;
 } REGATEO(i <= 10);
 ```
