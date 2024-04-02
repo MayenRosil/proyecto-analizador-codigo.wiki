@@ -10,51 +10,60 @@ Para el uso de operadores logicos en el lenguaje de programación "ATOM" son los
 COMO UTILIZAR "AND"
 
 ```javascript
-// Define variables
-let age = 20;
-let hasExperience = true;
+DEFENSA edad = 25;
+ARBITRO esEstudiante = true;
 
-pase (age < 25 Doblete hasExperience) {
-    console.log("This person is eligible for the football team!");
-} rechazo {
-    console.log("This person does not meet the requirements for the football team.");
+PASE (edad >= 18 DOBLETE esEstudiante) {
+    System.out.println("Eres mayor de edad y eres estudiante.");
+} RECHAZO {
+    System.out.println("No cumples con las condiciones.");
 }
+
 ```
 COMO UTILIZAR "OR" 
 ```javascript
-// Define variables
-let position = "delantero";
-let nationality = "Brasil";
+PLANTILLA EQUIPO ResultadoPartido {
+    PLANTILLA static void main(String[] args) {
+        DEFENSA golesEquipo = 2;
+        DEFENSA golesEquipoContrario = 2;
 
-
-PASE (position === "delantero" Solo nationality === "Brasil") {
-    console.log("This player is either a forward or from Brazil.");
-} RECHAZO{
-    console.log("This player does not meet the specified criteria.");
+        PASE (golesEquipo > golesEquipoContrario SOLO golesEquipo == golesEquipoContrario) {
+            System.out.println("El equipo ganó el partido o empató.");
+        } RECHAZO {
+            System.out.println("El equipo perdió el partido.");
+        }
+    }
 }
 
 ```
 COMO UTILIZAR "NOT"
 ```javascript
-// Define variables
-let isInjured = true;
+PLANTILLA EQUIPO ResultadoPartido {
+    PLANTILLA static void main(String[] args) {
+        ARBITRO equipoGanoPartido = false;
 
-// Check if a player is not injured
-PASE (Gol_Anulado isInjured) {
-    console.log("This player is fit to play.");
-} RECHAZO {
-    console.log("This player is injured and cannot play.");
+        PASE (GOL_ANULADO equipoGanoPartido) {
+            System.out.println("El equipo perdió el partido.");
+        } RECHAZO {
+            System.out.println("El equipo ganó el partido.");
+        }
+    }
 }
+
 
 ```
 COMO UTILIZAR "XOR"
 ```javascript
-// Definir dos valores booleanos
-let a = true;
-let b = false;
+PLANTILLA EQUIPO ResultadoPartido {
+    PLANTILLA static void main(String[] args) {
+        DEFENSA golesMarcados = 3;
+        DEFENSA golesEncajados = 0;
 
-// Calcular el XOR entre a y b
-let resultadoXOR = a Mano_A_Mano b;
+        PASE ((golesMarcados >= 3) MANO_A_MANO (golesEncajados == 0)) {
+            System.out.println("El equipo ganó de manera contundente.");
+        } RECHAZO {
+            System.out.println("El equipo no ganó de manera contundente.");
+        }
+    }
+}
 
-// Imprimir el resultado
-console.log(resultadoXOR); // Imprimirá true
