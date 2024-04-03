@@ -17,7 +17,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 |DO|[TIRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
 |DOUBLE|[VOLANTE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |ELSE|[RECHAZO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
-|ENUM|[CAMISOLA]| 
+|ENUM|[CAMISOLA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ENUMERACIONES)| 
 | EXTENDS       |                 | 
 | FINAL         |                 | 
 | FINALLY       |                 | 
