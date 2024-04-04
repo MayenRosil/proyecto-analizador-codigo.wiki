@@ -79,7 +79,7 @@ PASE (x > 5){
 ```
 **Como usar VASCULACION**
 ```javascript
-DRIBLE (DEFENZA K = 0;K<10){
+DRIBLE (DEFENSA K = 0;K<10){
 PASE (K==5){
 VASCULACION;
 }
