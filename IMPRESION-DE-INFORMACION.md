@@ -1,1 +1,1 @@
-Espacio para impresion de informacion a consola o ventana emergente.
+En ATOM, la impresión de información se realiza mendiante la instrucción DISPARO, la cual recibe como parámetro un texto o expresión, y muestra en pantalla la información obtenida.
