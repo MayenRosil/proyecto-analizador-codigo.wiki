@@ -4,7 +4,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 | PALABRA CLAVE | ATOM            | 
 |---------------|-----------------| 
 | ABSTRACT      |                 | 
-| ASSERT        |                 | 
+| ASSERT        |  ANOTAR         | 
 |BOOLEAN|[ARBITRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |BREAK|[FALTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
 |BYTE|[DELANTERO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)|
