@@ -4,7 +4,7 @@ En ATOM, un bloque de código es una secuencia de declaraciones encerradas entre
 ```javascript
 PLANTILLA PARTIDO ejemploBloqueCodigo {
 
-    PLANTILLA BLOQUEO FORMACION main(LATERAL[] args) {
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
         DEFENSA x = 10;
 
         PASE(x>5) { //Inicio del bloque de código
