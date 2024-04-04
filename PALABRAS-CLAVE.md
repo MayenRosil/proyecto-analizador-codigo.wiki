@@ -1,5 +1,6 @@
 En ATOM, las palabras clave son los términos reservados que tienen significados específicos y no pueden ser utilizados como nombres de variables, métodos o clases. Aquí encontraran una lista de las palabras clave inspiradas en el lenguaje de programación JAVA del cual este toma su estructura siendo las siguientes:
 
+
 | PALABRA CLAVE | ATOM            | 
 |---------------|-----------------| 
 | ABSTRACT      |                 | 
@@ -65,6 +66,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 |CONTINUE|VASCULACION|
 |PACKAGE|FISICO|
 |DEFAULT|OFFSIDE|
+
 
 **Como usar TECNICO**
 ```javascript
