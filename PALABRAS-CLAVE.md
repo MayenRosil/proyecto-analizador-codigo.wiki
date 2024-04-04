@@ -13,7 +13,7 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 |CHAR|[TECNICO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |CLASS|[PARTIDO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#clases)| 
 | CONST         | (no utilizado)   | 
-| CONTINUE      |[CONTINUE]        | 
+| CONTINUE      |[VASCULACION]        | 
 |DEFAULT|[NO_CONVOCADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |DO|[TIRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
 |DOUBLE|[VOLANTE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
