@@ -3,6 +3,7 @@ Para el uso correcto del lenguaje de programación "ATOM" al ser inspirado en el
 | JAVA          | ATOM              |
 | ------------- | ----------------- |
 |BYTE|DELANTERO|
+|STRING|LATERAL|
 |SHORT|CENTROCAMPISTA|
 |INT|DEFENSA|
 |LONG|PORTERO|
@@ -16,6 +17,12 @@ Para el uso correcto del lenguaje de programación "ATOM" al ser inspirado en el
 DELANTERO valor = 100;
 
 ```
+
+**Como usar LATERAL**
+```javascript
+LATERAL texto = "Hola mundo"; 
+```
+
 **Como usar CENTROCAMPISTA**
 ```javascript
 CENTROCAMPISTA numero = 1000; // Declaración e inicialización de una variable short
