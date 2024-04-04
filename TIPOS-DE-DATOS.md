@@ -32,7 +32,7 @@ DELANTERO valor = 100;
 Define un número entero entre -32,768 y 32,767
 ```javascript
 CENTROCAMPISTA numero = 1000; 
-System.out.println("El valor de la variable 'numero' es: " + numero);
+DISPARO("El valor de la variable 'numero' es: " + numero);
 ```
 
 ***
@@ -43,7 +43,7 @@ System.out.println("El valor de la variable 'numero' es: " + numero);
 Define un número entero entre -2,147,483,648 y 2,147,483,647
 ```javascript
 DEFENSA numero = 1000000;
-System.out.println("El valor de la variable 'numero' es: " + numero);
+DISPARO("El valor de la variable 'numero' es: " + numero);
 ```
 
 ***
@@ -54,7 +54,7 @@ System.out.println("El valor de la variable 'numero' es: " + numero);
 Define un número entre -9,223,372,036,854,775,808 y 9,223,372,036,854,775,807
 ```javascript
 PORTERO numero = 100000000;
-System.out.println("El valor de la variable 'numero' es: " + numero); 
+DISPARO("El valor de la variable 'numero' es: " + numero); 
 ```
 
 ***
@@ -65,7 +65,7 @@ System.out.println("El valor de la variable 'numero' es: " + numero);
 Define un número fraccionario de hasta 7 cifras decimales.
 ```javascript
 EXTREMO numero = 3.1415; 
-System.out.println("El valor de la variable 'numero' es: " + numero); 
+DISPARO("El valor de la variable 'numero' es: " + numero); 
 ```
 
 ***
@@ -76,7 +76,7 @@ System.out.println("El valor de la variable 'numero' es: " + numero);
 Define un número fraccionario de hasta 15 cifras decimales.
 ```javascript
 VOLANTE numero = 3.14159263; 
-System.out.println("El valor de la variable 'numero' es: " + numero); 
+DISPARO("El valor de la variable 'numero' es: " + numero); 
 ```
 
 ***
@@ -87,7 +87,7 @@ System.out.println("El valor de la variable 'numero' es: " + numero);
 Define un texto con un único caracter.
 ```javascript
 TECNICO texto = "H"; 
-System.out.println("El valor de la variable 'texto' es: " + texto); 
+DISPARO("El valor de la variable 'texto' es: " + texto); 
 ```
 
 ***
@@ -98,7 +98,7 @@ System.out.println("El valor de la variable 'texto' es: " + texto);
 Define un texto con varios caracteres.
 ```javascript
 LATERAL texto = "Hola mundo"; 
-System.out.println("El valor de la variable 'texto' es: " + texto); 
+DISPARO("El valor de la variable 'texto' es: " + texto); 
 ```
 
 ***
@@ -109,5 +109,5 @@ System.out.println("El valor de la variable 'texto' es: " + texto);
 Define un valor booleano, verdadero o falso.
 ```javascript
 ARBITRO esVerdadero = true; 
-System.out.println("El valor de la variable 'esVerdadero ' es: " + esVerdadero ); 
+DISPARO("El valor de la variable 'esVerdadero ' es: " + esVerdadero ); 
 ```
