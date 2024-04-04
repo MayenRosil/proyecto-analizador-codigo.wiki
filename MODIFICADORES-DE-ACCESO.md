@@ -8,15 +8,15 @@ Para el uso de los modificadores de acceso en el lenguaje de programación "ATOM
 > |PROTECTED|LESIONADO|
 
 
-**Ejemplos de PLANTILLA** 
-```
+**Ejemplos de PLANTILLA**
+```javascript
 PLANTILLA EQUIPO MiClase {
     // Variables, métodos, constructores, etc.
 }
 ```
 
 **Ejemplos de BANCA** 
-```
+```javascript
 PLANTILLA EQUIPO MiClase {
     BANCA DEFENSA miVariable;
     // Constructor
@@ -25,14 +25,14 @@ PLANTILLA EQUIPO MiClase {
 ```
 
 **Ejemplos de NO_CONVOCADO** 
-```
+```javascript
  NO_CONVOCADO MiClase {
     // Constructor
     }
 ```
 
 **Ejemplos de LESIONADO** 
-```
+```javascript
 PLANTILLA EQUIPO MiClase {
     LESIONADO DEFENSA miVariableProtegida;
 }
