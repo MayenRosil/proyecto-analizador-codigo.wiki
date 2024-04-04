@@ -14,6 +14,10 @@ PLATILLA PARTIDO Ejemplo {
 }
 ```
 
+
+***
+
+
 #### ALCANCE DE METODO (Method scope):
 Las variables declaradas dentro de un método solo son accesibles dentro de ese método.
 
@@ -26,6 +30,10 @@ PLANTILLA PARTIDO Ejemplo {
     }
 }
 ```
+
+
+***
+
 
 ### ALCANCE DE BLOQUE (Block scope):
 Las variables declaradas dentro de bloques de código (como bucles "DRIBLE" y "REGATEO", o bloques "PASE") solo son accesibles dentro de ese bloque.
@@ -41,6 +49,10 @@ PLANTILLA PARTIDO Ejemplo {
     }
 }
 ```
+
+
+***
+
 ### ALCANCE DE PARAMETROS (Parameter scope):
 Las variables que actúan como parámetros de un método solo son accesibles dentro de ese método.
 
