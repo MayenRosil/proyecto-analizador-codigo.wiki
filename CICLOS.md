@@ -6,6 +6,7 @@ Para el uso de ciclos en el lenguaje de programación "ATOM" al ser inspirado en
 |WHILE|REGATEO|
 |DO WHILE|TIRO REGATEO|
 
+
 **Como usar DRIBLE**
 ```javascript
 DRIBLE(Inicialización; Condición; Expresion_de_actualizacion){
