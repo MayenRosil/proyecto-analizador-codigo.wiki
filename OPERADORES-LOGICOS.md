@@ -23,7 +23,7 @@ PASE (edad >= 18 DOBLETE esEstudiante) {
 COMO UTILIZAR "OR" 
 ```javascript
 PLANTILLA EQUIPO ResultadoPartido {
-    PLANTILLA static void main(String[] args) {
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
         DEFENSA golesEquipo = 2;
         DEFENSA golesEquipoContrario = 2;
 
@@ -39,7 +39,7 @@ PLANTILLA EQUIPO ResultadoPartido {
 COMO UTILIZAR "NOT"
 ```javascript
 PLANTILLA EQUIPO ResultadoPartido {
-    PLANTILLA static void main(String[] args) {
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
         ARBITRO equipoGanoPartido = false;
 
         PASE (GOL_ANULADO equipoGanoPartido) {
@@ -55,7 +55,7 @@ PLANTILLA EQUIPO ResultadoPartido {
 COMO UTILIZAR "XOR"
 ```javascript
 PLANTILLA EQUIPO ResultadoPartido {
-    PLANTILLA static void main(String[] args) {
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
         DEFENSA golesMarcados = 3;
         DEFENSA golesEncajados = 0;
 
