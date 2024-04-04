@@ -15,6 +15,8 @@ En ATOM, los métodos son porciones de código que cumplen una función específ
 
 ```
 
+***
+
 
 ### PARAMETROS
 En ATOM, los parámetros son enviados hacia un método para ser utilizados por el código que se encuentra definido dentro del mismo método.
