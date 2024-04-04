@@ -18,7 +18,7 @@ Para usar esta "CAMISOLA" se puede declarar variables de tipo "diaSemana" y asig
 **EJEMPLO:**
 ```javascript
 PLANTILLA PARTIDO EjemploCamisola {
-    PLANTILLA FORMACION JUGADOR main(String[] args) {
+    PLANTILLA FORMACION JUGADOR CHILENA(LATERAL[] args) {
         diaSemana dia = diaSemana.Lunes;
         SYSTEM.OUT.DISPARO("Hoy es " + dia);
     }
