@@ -3,55 +3,55 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 
 | PALABRA CLAVE | ATOM            | 
 |---------------|-----------------| 
-| ABSTRACT      |[BANDERIN]       | 
+| ABSTRACT      |[BANDERIN]        | 
 | ASSERT        |[ANOTAR]  
 |BOOLEAN|[ARBITRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |BREAK|[FALTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
 |BYTE|[DELANTERO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)|
 |CASE|[OPCION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
-| CATCH         |                 | 
+| CATCH         |[GOL]             | 
 |CHAR|[TECNICO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |CLASS|[PARTIDO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#clases)| 
-| CONST         | (no utilizado)  | 
-| CONTINUE      |[CONTINUE]       | 
+| CONST         | (no utilizado)   | 
+| CONTINUE      |[CONTINUE]        | 
 |DEFAULT|[NO_CONVOCADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |DO|[TIRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
 |DOUBLE|[VOLANTE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |ELSE|[RECHAZO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
 |ENUM|[CAMISOLA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ENUMERACIONES)| 
-| EXTENDS       |                 | 
-| FINAL         |                 | 
-| FINALLY       |                 | 
+| EXTENDS       |[PENALTI]         |  
+| FINAL         |[TARJETA_ROJA]    | 
+| FINALLY       |[TARJETA_AMARILLA]| 
 |FLOAT|[EXTREMO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |FOR|[DRIBLE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
 | GOTO          | (no utilizado)  | 
 |IF|[PASE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
-| IMPLEMENTS    |                 | 
+| IMPLEMENTS    |[REMATE]         | 
 |IMPORT|[ALCANSA_BOLA]| 
-| INSTANCEOF    |                 | 
+| INSTANCEOF    |[SAQUE_DE_ESQUINA]| 
 |INT|[DEFENSA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
-| INTERFACE     |                 | 
+| INTERFACE     |[SAQUE_DE_PORTERIA]|                 | 
 |LONG|[PORTERO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
-| NATIVE        |                 | 
+| NATIVE        |[LOCAL]          | 
 |NEW|[CONTRATACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#instancias)| 
-| PACKAGE       |                 | 
+| PACKAGE       |[FISICO]         | 
 |PRIVATE|[BANCA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |PROTECTED|[LESIONADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
 |PUBLIC|[PLANTILLA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)|
 |RETURN|[CONTRA_ATAQUE]| 
 |SHORT|[CENTROCAMPISTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
-| STATIC        |                 | 
-| STRICTFP      |                 | 
-| SUPER         |                 | 
+| STATIC        |[BLOQUEO]        | 
+| STRICTFP      |[MARCAR]         | 
+| SUPER         |[GOL_OLIMPICO]   | 
 |SWITCH|[PASE_FILTRADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
-| SYNCHRONIZED  |                 | 
+| SYNCHRONIZED  |[JUGADA]         | 
 |THIS|[PELOTA](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS#constructores)| 
-| THROW         |                 | 
-| THROWS        |                 | 
-| TRANSIENT     |                 | 
-| TRY           |                 | 
+| THROW         |[ESQUINA]        | 
+| THROWS        |[CABEZAZO]       | 
+| TRANSIENT     |[BICICLETA]      | 
+| TRY           |[REPETIR]        | 
 |VOID|[FORMACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ALCANSE-DE-VARIABLES/_edit)| 
-| VOLATILE      |                 | 
+| VOLATILE      |[CARRERA]        | 
 |WHILE|[REGATEO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)|
 
 
