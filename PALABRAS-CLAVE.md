@@ -211,4 +211,53 @@ FISICO com.ejemplo.miproyecto;
 }
 
 ```
+**Como usar MARCAR**
+```javascript
+PLANTILLA MARCAR PARTIDO Calculadora {
+    PLANTILLA MARCAR VOLANTE sumar(VOLANTE a, VOLANTE b) {
+        CONTRA_ATAQUE a + b;
+    }
+}
 
+```
+**Como usar GOL_OLIMPICO**
+```javascript
+
+PLANTILLA PARTIDO Animal {
+    BANCA LATERAL nombre;
+
+    PLANTILLA Animal(LATERAL nombre) {
+        this.nombre = nombre;
+    }
+}
+
+PLANTILLA PARTIDO Perro extends Animal {
+    BANCA LATERAL raza;
+
+    PLANTILLA Perro(LATERAL nombre, LATERAL raza) {
+        GOL_OLIMPICO(nombre); // Llamada al constructor de la superclase Animal
+        PELOTA.raza = raza;
+    }
+}
+
+```
+**Como usar JUGADA**
+```javascript
+PLANTILLA FORMACION metodo() {
+    JUGADA (PELOTA) { 
+        // Bloque de código sincronizado
+    }
+}
+
+```
+**Como usar ESQUINA**
+```javascript
+PLANTILLA EQUIPO CHILENA{
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
+        REPETIR {
+            ESQUINA CONTRATACION RuntimeException("¡Este es un error provocado!");
+        } GOL (RuntimeException e) {
+            System.out.println("Excepción atrapada: " + e.getMessage());
+        }
+    }
+}
