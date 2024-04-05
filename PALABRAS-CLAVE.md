@@ -261,3 +261,40 @@ PLANTILLA EQUIPO CHILENA{
         }
     }
 }
+```
+**Como usar CABEZAZO**
+```javascript
+
+PLANTILLA PARTIDO CHILENA{
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) CABEZAZO Exception {
+        ESQUINA CONTRATACION Exception("¡Este es un error provocado!");
+    }
+}
+```
+**Como usar BICICLETA**
+```javascript
+
+ALCANSA_BOLA java.io.Serializable;
+
+PARTIDO Ejemplo REMATE Serializable {
+    BICICLETA LATERAL dato; // Campo marcado como transient
+}
+```
+**Como usar REPETIR**
+```javascript
+PLANTILLA PARTIDO CHILENA{
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
+        REPETIR{
+            DEFENZA resultado = 10 / 0; // Intentar dividir por cero
+            System.out.println("Resultado de la división: " + resultado);
+        } GOL (ArithmeticException e) {
+            System.out.println("¡Error aritmético! No se puede dividir por cero.");
+        }
+    }
+}
+```
+**Como usar CARRERA**
+```javascript
+PLANTILLA PARTIDO CHILENA{
+    BANCA BLOQUEO CARRERA DEFENSA variableCompartida = 0;
+}
