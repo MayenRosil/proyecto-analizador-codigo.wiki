@@ -96,3 +96,119 @@ Pendiente
 OFFSIDE PLANTILLA 
 
 ```
+**Como usar BANDERIN**
+```javascript
+ /**
+ * Este abstracto representa una figura geométrica.
+ */
+PLANTILLA BANDERIN PARTIDO FiguraGeometrica {
+    PLANTILLA BANDERIN VOLANTE calcularArea();
+}
+
+```
+**Como usar ANOTAR**
+```javascript
+ PLANTILLA PARTIDO Main {
+    PLANTILLA BLOQUEO FORMACION main(LATERAL[] args) {
+        DEFENSA x = 10;
+        ANOTAR x > 0 : "El valor de x no puede ser negativo";
+        System.out.println("x es positivo");
+    }
+}
+
+```
+**Como usar GOL**
+```javascript
+ PLANTILLA PARTIDO Main {
+    PLANTILLA BLOQUEO FORMACION main(LATERAL[] args) {
+        REPETIR {
+            DEFENSA resultado = 10 / 0; // Esto arrojará una ArithmeticException
+        } GOL (ArithmeticException e) {
+            System.err.println("Error: División por cero.");
+        }
+    }
+}
+
+```
+**Como usar PENALTI**
+```javascript
+ PLANTILLA PARTIDO MiClaseHija PENALTI MiClasePadre {
+
+```
+**Como usar TARJETA_ROJA**
+```javascript
+ TARJETA_ROJA DEFENSA x = 10;
+
+```
+**Como usar TARJETA_AMARILLA**
+```javascript
+ REPETIR {
+    // Bloque de código que puede lanzar una excepción
+    // ...
+} GOL (Exception e) {
+    // Manejo de la excepción
+    // ...
+} TARJETA_AMARILLA {
+    // Bloque de código que se ejecutará siempre
+    // ...
+} 
+
+```
+**Como usar REMATE**
+```javascript
+ PLANTILLA PARTIDO MiClase REMATE MiInterfaz {
+
+```
+**Como usar ALCANSA_BOLA**
+```javascript
+ALCANZA_BOLA java.util.ArrayList;
+
+```
+**Como usar SAQUE_DE_ESQUINA**
+```javascript
+ PASE (obj SAQUE_DE_ESQUINA MiClase) {
+    // Se ejecuta si obj es una instancia de MiClase
+} RECHAZO PASE (obj instanceof MiInterfaz) {
+    // Se ejecuta si obj es una instancia de una clase que implementa MiInterfaz
+} RECHAZO {
+    // Se ejecuta si obj no es una instancia de MiClase ni de una clase que implementa MiInterfaz
+}
+
+```
+**Como usar SAQUE_DE_PORTERIA**
+```javascript
+ PLANTILLA SAQUE_DE_PORTERIA MiInterfaz {
+    FORMACION metodo1();
+    DEFENSA metodo2();
+}
+
+```
+**Como usar LOCAL**
+```javascript
+ PLANTILLA LOCAL FORMACION metodoNativo();
+
+```
+**Como usar FISICO**
+```javascript
+FISICO com.ejemplo.miproyecto;
+
+```
+**Como usar CONTRA_ATAQUE**
+```javascript
+ PLANTILLA DEFENSA sumar(DEFENSA a, DEFENSA b) {
+    CONTRA_ATAQUE  a + b;
+}
+
+```
+**Como usar BLOQUEO**
+```javascript
+ PLANTILLA BANDERIN PARTIDO {
+    BANDERIN ARBITRO variableEstatica = 10;
+
+    BANDERIN FORMACION metodoEstatico() {
+        PASE.out.println("Este es un método estático.");
+    }
+}
+
+```
+
