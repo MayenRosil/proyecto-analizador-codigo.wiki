@@ -60,15 +60,8 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 
 -----------------------------------------------------
 
-# PENDIENTE REASIGNAR A SU SEGMENTO DE UTILIZACION.
-
-| JAVA              | ATOM              |
-| ----------------- | ----------------- |
-|RETURN|TECNICO|
-|CONTINUE|VASCULACION|
-|PACKAGE|FISICO|
-|DEFAULT|OFFSIDE|
-
+# UTILIZACION
+En ATOM al ser inspirado en la sintaxis de Java, a continuación se mostraran la aplicación de varias de ellas en la sintaxis ATOM:
 
 **Como usar TECNICO**
 ```javascript
