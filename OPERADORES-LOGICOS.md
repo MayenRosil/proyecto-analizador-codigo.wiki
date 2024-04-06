@@ -1,6 +1,6 @@
 Para el uso de operadores logicos en el lenguaje de programación "ATOM" son los siguientes:
 
-|DESCRIPCION|ATOM|
+|NOMBRE DE OPERACION|ATOM|
 | ----------- | ------------ |
 |AND|DOBLETE|
 |OR|SOLO|
