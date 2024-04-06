@@ -1,6 +1,6 @@
 Para el uso de sentencias de control en el lenguaje de programación "ATOM" al ser inspirado en el futbol, se les a designado a las palabras reservadas con acciones dentro del juego siendo:
 
-|NOMBRE|ATOM|
+|PALABRA CLAVE|ATOM|
 | ---------- | ----------- |
 |IF|PASE|
 |ELSE|RECHAZO|
