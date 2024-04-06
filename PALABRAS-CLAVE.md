@@ -15,6 +15,8 @@ En ATOM, las palabras clave son los términos reservados que tienen significados
 | CONST         | (no utilizado)   | 
 | CONTINUE      |[VASCULACION]        | 
 |DEFAULT|[NO_CONVOCADO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)| 
+|IMPRESIÓN DE INFORMACIÓN | DISPARO| 
+|LECTURA DE INFORMACIÓN | VAR| 
 |DO|[TIRO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)| 
 |DOUBLE|[VOLANTE](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/TIPOS-DE-DATOS)| 
 |ELSE|[RECHAZO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/SENTENCIAS-DE-CONTROL)| 
