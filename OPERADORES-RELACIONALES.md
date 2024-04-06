@@ -1,6 +1,6 @@
 Para el uso de operadores relacionales en el lenguaje de programación "ATOM" son los siguientes:
 
-|PALABRA CLAVE|ATOM|
+|NOMBRE DE OPERACION|ATOM|
 | ------------------ | ---- |
 |MAYOR QUE|>|
 |MAYOR O IGUAL QUE|>=|
