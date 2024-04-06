@@ -14,9 +14,9 @@ DEFENSA edad = 25;
 ARBITRO esEstudiante = true;
 
 PASE (edad >= 18 DOBLETE esEstudiante) {
-    System.out.println("Eres mayor de edad y eres estudiante.");
+    DISPARO("Eres mayor de edad y eres estudiante.");
 } RECHAZO {
-    System.out.println("No cumples con las condiciones.");
+    DISPARO("No cumples con las condiciones.");
 }
 
 ```
@@ -28,9 +28,9 @@ PLANTILLA EQUIPO ResultadoPartido {
         DEFENSA golesEquipoContrario = 2;
 
         PASE (golesEquipo > golesEquipoContrario SOLO golesEquipo == golesEquipoContrario) {
-            System.out.println("El equipo ganó el partido o empató.");
+            DISPARO("El equipo ganó el partido o empató.");
         } RECHAZO {
-            System.out.println("El equipo perdió el partido.");
+            DISPARO("El equipo perdió el partido.");
         }
     }
 }
@@ -43,9 +43,9 @@ PLANTILLA EQUIPO ResultadoPartido {
         ARBITRO equipoGanoPartido = false;
 
         PASE (GOL_ANULADO equipoGanoPartido) {
-            System.out.println("El equipo perdió el partido.");
+            DISPARO("El equipo perdió el partido.");
         } RECHAZO {
-            System.out.println("El equipo ganó el partido.");
+            DISPARO("El equipo ganó el partido.");
         }
     }
 }
@@ -60,9 +60,9 @@ PLANTILLA EQUIPO ResultadoPartido {
         DEFENSA golesEncajados = 0;
 
         PASE ((golesMarcados >= 3) MANO_A_MANO (golesEncajados == 0)) {
-            System.out.println("El equipo ganó de manera contundente.");
+            DISPARO("El equipo ganó de manera contundente.");
         } RECHAZO {
-            System.out.println("El equipo no ganó de manera contundente.");
+            DISPARO("El equipo no ganó de manera contundente.");
         }
     }
 }
