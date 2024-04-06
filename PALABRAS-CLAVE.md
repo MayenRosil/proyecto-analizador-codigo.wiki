@@ -114,7 +114,7 @@ PLANTILLA BANDERIN PARTIDO FiguraGeometrica {
     PLANTILLA BLOQUEO FORMACION main(LATERAL[] args) {
         DEFENSA x = 10;
         ANOTAR x > 0 : "El valor de x no puede ser negativo";
-        System.out.println("x es positivo");
+        DISPARO("x es positivo");
     }
 }
 
@@ -126,7 +126,7 @@ PLANTILLA BANDERIN PARTIDO FiguraGeometrica {
         REPETIR {
             DEFENSA resultado = 10 / 0; // Esto arrojará una ArithmeticException
         } GOL (ArithmeticException e) {
-            System.err.println("Error: División por cero.");
+            DISPARO("Error: División por cero.");
         }
     }
 }
@@ -208,7 +208,7 @@ FISICO com.ejemplo.miproyecto;
     BANDERIN ARBITRO variableEstatica = 10;
 
     BANDERIN FORMACION metodoEstatico() {
-        PASE.out.println("Este es un método estático.");
+       DISPARO("Este es un método estático.");
     }
 }
 
@@ -229,7 +229,7 @@ PLANTILLA PARTIDO Animal {
     BANCA LATERAL nombre;
 
     PLANTILLA Animal(LATERAL nombre) {
-        this.nombre = nombre;
+        PELOTA.nombre = nombre;
     }
 }
 
@@ -259,7 +259,7 @@ PLANTILLA EQUIPO CHILENA{
         REPETIR {
             ESQUINA CONTRATACION RuntimeException("¡Este es un error provocado!");
         } GOL (RuntimeException e) {
-            System.out.println("Excepción atrapada: " + e.getMessage());
+            DISPARO("Excepción atrapada: " + e.getMessage());
         }
     }
 }
@@ -288,9 +288,9 @@ PLANTILLA PARTIDO CHILENA{
     PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
         REPETIR{
             DEFENZA resultado = 10 / 0; // Intentar dividir por cero
-            System.out.println("Resultado de la división: " + resultado);
+            DISPARO("Resultado de la división: " + resultado);
         } GOL (ArithmeticException e) {
-            System.out.println("¡Error aritmético! No se puede dividir por cero.");
+            DISPARO("¡Error aritmético! No se puede dividir por cero.");
         }
     }
 }
