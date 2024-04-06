@@ -163,7 +163,7 @@ PLANTILLA BANDERIN PARTIDO FiguraGeometrica {
 ```
 **Como usar ALCANSA_BOLA**
 ```javascript
-ALCANZA_BOLA java.util.ArrayList;
+ALCANZA_BOLA ejemplo.miproyecto.miclase;
 
 ```
 **Como usar SAQUE_DE_ESQUINA**
