@@ -12,7 +12,7 @@
 * [CICLOS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CICLOS)
 * [MODIFICADORES DE ACCESO](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/MODIFICADORES-DE-ACCESO)
 * [CLASES, ATRIBUTOS, CONSTRUCTORES E INTANCIAS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/CLASES,-ATRIBUTOS,-CONSTRUCTORES-E-INSTANCIAS)
-* [ALCANCE DE VARIABLES](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ALCANSE-DE-VARIABLES)
+* [ALCANCE DE VARIABLES](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ALCANCE-DE-VARIABLES)
 * [METODOS Y PARAMETROS](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/METODOS-Y-PARAMETROS)
 * [IMPRESION DE INFORMACION](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/IMPRESION-DE-INFORMACION)
 * [ENUMERACIONES](https://github.com/MayenRosil/proyecto-analizador-codigo/wiki/ENUMERACIONES)
