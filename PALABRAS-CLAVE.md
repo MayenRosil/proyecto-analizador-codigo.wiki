@@ -103,8 +103,8 @@ PLANTILLA BANDERIN PARTIDO FiguraGeometrica {
 ```
 **Como usar ANOTAR**
 ```javascript
- PLANTILLA PARTIDO Main {
-    PLANTILLA BLOQUEO FORMACION main(LATERAL[] args) {
+ PLANTILLA PARTIDO CHILENA{
+    PLANTILLA BLOQUEO FORMACION CHILENA (LATERAL[] args) {
         DEFENSA x = 10;
         ANOTAR x > 0 : "El valor de x no puede ser negativo";
         DISPARO("x es positivo");
@@ -114,8 +114,8 @@ PLANTILLA BANDERIN PARTIDO FiguraGeometrica {
 ```
 **Como usar GOL**
 ```javascript
- PLANTILLA PARTIDO Main {
-    PLANTILLA BLOQUEO FORMACION main(LATERAL[] args) {
+ PLANTILLA PARTIDO CHILENA{
+    PLANTILLA BLOQUEO FORMACION CHILENA(LATERAL[] args) {
         REPETIR {
             DEFENSA resultado = 10 / 0; // Esto arrojará una ArithmeticException
         } GOL (ArithmeticException e) {
