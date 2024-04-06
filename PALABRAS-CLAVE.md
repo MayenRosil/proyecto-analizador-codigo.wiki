@@ -269,10 +269,11 @@ PLANTILLA PARTIDO CHILENA{
 **Como usar BICICLETA**
 ```javascript
 
-ALCANSA_BOLA java.io.Serializable;
+PARTIDO Persona {
+    BANCA LATERAL nombre;
+    BANCA BICICLETA LATERAL contraseña;
 
-PARTIDO Ejemplo REMATE Serializable {
-    BICICLETA LATERAL dato; // Campo marcado como transient
+    
 }
 ```
 **Como usar REPETIR**
